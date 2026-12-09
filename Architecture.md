@@ -35,6 +35,6 @@ flowchart LR
 6. **`services/content-service`** *(private RPC only)*: Owns `content-cache` R2 bucket. Fetches & normalizes optional read-only Quran Foundation night passages and LaunchGood campaigns with R2 caching and bundled static fallbacks.
 
 ## Related ADRs
-- [ADR-001: Cloudflare Platform & Account Pinning](./ADRs/001-cloudflare-platform.md)
-- [ADR-002: Horizontal D1 Sharding & Regional DOs](./ADRs/002-horizontal-d1-sharding.md)
-- [ADR-003: AI Adab Guardian, Crisis Intercept & Privacy](./ADRs/003-ai-adab-guardian-and-privacy.md)
+- [ADR-001: Cloudflare Platform & Account Pinning](./ADRs-001-cloudflare-platform)
+- [ADR-002: Horizontal D1 Sharding & Regional DOs](./ADRs-002-horizontal-d1-sharding)
+- [ADR-003: AI Adab Guardian, Crisis Intercept & Privacy](./ADRs-003-ai-adab-guardian-and-privacy)

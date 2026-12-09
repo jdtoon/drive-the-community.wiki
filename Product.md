@@ -1,7 +1,7 @@
 # Product Specification — The Final Third (*Thuluth · ثلث*)
 
 > **UX Spec Status:** **LOCKED** in Issue [`D2`](https://github.com/jdtoon/drive-the-community/issues/8)  
-> **Visual Identity:** Direction B — *Obsidian Moonstone & Dawn Copper* ([Design-Direction.md](./Design-Direction.md))  
+> **Visual Identity:** Direction B — *Obsidian Moonstone & Dawn Copper* ([Design-Direction.md](./Design-Direction))  
 > **Interactive UX Board:** `docs/design/d2-ux-flows-board/` (preview via `node scripts/serve-d2-board.mjs 4174`)
 
 ---
